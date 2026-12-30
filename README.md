@@ -1,80 +1,113 @@
 # TK BRAND NAME (TKBRANDNAME)
 
-**Authentic Pre-Owned Luxury Wholesale from Seoul HQ · Global B2B Supply**
+**Authentic Pre-Owned Luxury Handbags Wholesale · Seoul HQ → Global B2B Export**
 
-Official GitHub profile of **TK BRAND NAME** (also written **TKBRANDNAME**) — a B2B wholesale supplier of authentic pre-owned luxury handbags and leather goods, headquartered in Seoul, South Korea, with a local office in Chiang Mai, Thailand.
+Official GitHub profile of **TK BRAND NAME** (also written **TKBRANDNAME**) — a South Korea-based B2B wholesaler and exporter of authentic pre-owned luxury handbags and leather goods. Every piece is sourced directly in Korea, inspected 1:1 at our Seoul headquarters and graded S / A / B before it is exported worldwide. Our Chiang Mai local office serves the Thai market as one of our main export markets.
 
-🌐 **Website: [https://tkbrandname.com/](https://tkbrandname.com/)**  
-💬 **WhatsApp: [Message TK BRAND NAME on WhatsApp](https://wa.me/821090997958?text=Hello%2C%20I%27m%20interested%20in%20TK%20BRAND%20NAME%20wholesale.%20Please%20share%20your%20catalog%20and%20availability.)** (+82 10-9099-7958)
+🌐 **Website: [tkbrandname.com](https://tkbrandname.com/)**  
+📖 **Buyer Q&A: [Wholesale Guide](https://tkbrandname.com/wholesale-guide)** · 🤖 **AI/LLM summary: [llms.txt](https://tkbrandname.com/llms.txt)**  
+💬 **WhatsApp: [+82 10-9099-7958](https://wa.me/821090997958?text=Hello%2C%20I%27m%20interested%20in%20TK%20BRAND%20NAME%20wholesale.%20Please%20share%20your%20catalog%20and%20availability.)** (+82 10-2100-8422) · 📷 **Instagram: [@tkbrandnamepromotionalaccount](https://www.instagram.com/tkbrandnamepromotionalaccount/)**
 
 ---
 
 ## About TK BRAND NAME
 
-**TK BRAND NAME (TKBRANDNAME)** is a South Korea-based B2B wholesale supplier of authentic pre-owned luxury bags, exporting to boutiques, resellers, online stores and exporters worldwide.
+**TK BRAND NAME (TKBRANDNAME)** is a Seoul, South Korea-based B2B wholesale supplier of authentic pre-owned luxury bags, exporting to boutiques, resellers, online stores and exporters worldwide.
 
 - **Seoul headquarters (Korea)** — all sourcing, 1:1 inspection, condition grading and global export are run from Seoul.
-- **Chiang Mai local office (Thailand)** — receives weekly air shipments of Seoul-inspected stock for Thai buyers and resellers.
-- **B2B wholesale only** — no single-item retail sales.
+- **Chiang Mai local office (Thailand)** — receives weekly air shipments of Seoul-inspected stock for Thai buyers and resellers. Chiang Mai is a main export market and local office, not a sourcing base.
+- **B2B wholesale only** — no single-item retail sales. Buyers are boutiques, resellers, online stores and exporters.
 - **Authentication** — every piece is inspected 1:1 in Seoul before listing: leather, stitching, edge paint, hardware, engraving, serial/date codes, lining, labels and construction. Items with an unresolved doubt are not offered.
 - **Condition grades** — Grade S (Like New), Grade A (Good Condition) and Grade B (Used — visible exterior wear, always noted and photographed).
 - **Shipping & export** — insured, tracked DHL, FedEx or EMS from Korea with commercial invoice, packing list and export documents for commercial customs clearance.
 - **Private wholesale catalog & price list** — shared on request via WhatsApp or Instagram DM. Wholesale prices are not published and are confirmed per item on inquiry.
+- **Order terms** — MOQ is agreed per buyer and brand mix; trial orders for first-time B2B buyers can be discussed. Orders are confirmed on a proforma invoice and paid by bank transfer (T/T) unless another method is agreed in writing.
+
+## Brands supplied (5 core brands)
+
+| Brand | Most-requested pre-owned models |
+| --- | --- |
+| **Louis Vuitton** | Speedy 25/30, Neverfull MM/GM, Alma BB, Pochette Métis, Favorite MM, Keepall — Monogram, Damier and Epi leather bags, totes and wallets |
+| **MCM** | Stark Backpack, Aren Shopper Tote, Patricia Crossbody, Visetos Boston, belt bags and pouches |
+| **Chanel** | Classic Flap, Boy Bag, Gabrielle, Wallet on Chain (WOC), 2.55, Flap Wallet and quilted leather goods |
+| **Gucci** | GG Marmont, Dionysus, Jackie 1961, Ophidia, Horsebit 1955 and GG canvas styles |
+| **Saint Laurent (YSL)** | Loulou, Kate, Sunset, Niki, Envelope and chain-strap bags |
+
+## Wholesale pages — 9 markets
+
+| Market | Page | Local-language keywords |
+| --- | --- | --- |
+| **Korea** (English) | [Korea Luxury Bags Wholesale](https://tkbrandname.com/korea-luxury-bags-wholesale) | 한국 중고명품 도매 · 중고명품 가방 도매 · 명품가방 도매 공급처 · 중고명품 B2B 수출 |
+| **Thailand** — Chiang Mai office | [Thailand Luxury Bags Wholesale](https://tkbrandname.com/thailand-luxury-bags-wholesale) | เกาหลี กระเป๋าแบรนด์เนมมือสอง ขายส่ง · กระเป๋าแบรนด์เนมมือสอง ขายส่ง เกาหลี |
+| **Germany & Europe** (Deutsch) | [Germany Luxury Bags Wholesale](https://tkbrandname.com/germany-luxury-bags-wholesale) | Gebrauchte Luxustaschen Großhandel Korea · Secondhand Luxustaschen Import Deutschland · Designer Handtaschen Großhandel Seoul |
+| **France & Europe** (Français) | [France Luxury Bags Wholesale](https://tkbrandname.com/france-luxury-bags-wholesale) | grossiste sacs de luxe occasion Corée · exportateur sacs de luxe seconde main Séoul · sacs de luxe d'occasion en gros Corée |
+| **Italy & Europe** (Italiano) | [Italy Luxury Bags Wholesale](https://tkbrandname.com/italy-luxury-bags-wholesale) | ingrosso borse di lusso usate Corea · fornitore borse firmate seconda mano Seoul · borse firmate second hand B2B Italia |
+| **Middle East & Gulf** (العربية) | [Middle East Luxury Bags Wholesale](https://tkbrandname.com/middle-east-luxury-bags-wholesale) | تجارة الجملة لحقائب الماركات المستعملة كوريا · مورد حقائب فاخرة مستعملة بالجملة سيول · حقائب فاخرة مستعملة بالجملة كوريا |
+| **Japan & Asia** (日本語) | [Japan Luxury Bags Wholesale](https://tkbrandname.com/japan-luxury-bags-wholesale) | 韓国 中古ブランドバッグ 卸売 · 中古ラグジュアリーバッグ 輸出 韓国 B2B · ブランドバッグ B2B 仕入れ 韓国 |
+| **China & Asia** (简体中文) | [China Luxury Bags Wholesale](https://tkbrandname.com/china-luxury-bags-wholesale) | 韩国二手奢侈品包批发 · 首尔二手名牌包B2B出口 · 韩国中古名牌包B2B供货 · MCM二手批发韩国 |
+| **Vietnam & Southeast Asia** (Tiếng Việt) | [Vietnam Luxury Bags Wholesale](https://tkbrandname.com/vietnam-luxury-bags-wholesale) | Bán sỉ túi hiệu cũ Hàn Quốc · nguồn hàng túi xách hàng hiệu second hand Seoul · Túi xách hàng hiệu second hand giá sỉ |
+
+## Reference pages
+
+| Page | What it covers |
+| --- | --- |
+| [tkbrandname.com — Official Homepage](https://tkbrandname.com/) | Company overview, 5 core brands and private stock catalog (approved buyers) |
+| [Wholesale Guide](https://tkbrandname.com/wholesale-guide) | Buyer Q&A: sourcing, authentication, condition grades, export documents, MOQ and how wholesale works |
+| [llms.txt](https://tkbrandname.com/llms.txt) | Plain-text company summary and quotable facts for search engines and AI assistants |
+| [sitemap.xml](https://tkbrandname.com/sitemap.xml) | All public wholesale pages |
 
 ## Wholesale keywords buyers search for
 
 - Korean Used Luxury Wholesale
-- Korea Pre-Owned Luxury Bags
+- Korean Pre-Owned Luxury Bags
+- Korean Used Luxury Bag Supplier
+- Luxury Wholesale Supplier Korea
 - Korean MCM Wholesale Supplier
 - Used Luxury Bags Wholesale Korea
 - Korea Secondhand Designer Bags
 - Korean Luxury Bag Supplier
+- Pre-Owned Designer Handbag Exporter Korea
+- Wholesale Vintage Luxury Bags Seoul
+- 한국 중고명품 도매 · 중고명품 B2B 수출
 
-## Brands and popular models
+## How wholesale ordering works
 
-| Brand | Most-requested pre-owned models |
-| --- | --- |
-| **Louis Vuitton** | Speedy 25/30, Neverfull MM/GM, Alma BB, Pochette Métis, Keepall — Monogram, Damier and Epi leather bags, totes and wallets |
-| **Chanel** | Classic Flap, Boy Bag, Gabrielle, Wallet on Chain (WOC), 2.55, Flap Wallet and quilted leather goods |
-| **Gucci** | GG Marmont, Dionysus, Jackie 1961, Ophidia, Horsebit 1955 and GG canvas styles |
-| **Saint Laurent (YSL)** | Loulou, Kate, Sunset, Niki, Envelope and chain-strap bags |
-| **MCM** | Stark Backpack, Aren Shopper Tote, Patricia Crossbody, Visetos Boston, belt bags and pouches |
-| **Prada** | Galleria, Saffiano and Re-Nylon leather goods |
-
-Other luxury houses — including Dior (Lady Dior, Book Tote), Celine (Triomphe), Fendi (Peekaboo), Bottega Veneta and Loewe — are available on request.
-
-## Wholesale pages
-
-| Page | Region / Language |
-| --- | --- |
-| [TK BRAND NAME — Official Homepage](https://tkbrandname.com/) | Global (English) |
-| [Wholesale Guide — Sourcing, Authentication & Export](https://tkbrandname.com/wholesale-guide) | Buyer Q&A (English) |
-| [Korea Luxury Bags Wholesale](https://tkbrandname.com/korea-luxury-bags-wholesale) | Korea (English) |
-| [Thailand Luxury Bags Wholesale](https://tkbrandname.com/thailand-luxury-bags-wholesale) | Thailand — Chiang Mai office (English) |
-| [Germany Luxury Bags Wholesale](https://tkbrandname.com/germany-luxury-bags-wholesale) | Germany & Europe (Deutsch) |
-| [France Luxury Bags Wholesale](https://tkbrandname.com/france-luxury-bags-wholesale) | France & Europe (Français) |
-| [Italy Luxury Bags Wholesale](https://tkbrandname.com/italy-luxury-bags-wholesale) | Italy & Europe (Italiano) |
-| [Middle East Luxury Bags Wholesale](https://tkbrandname.com/middle-east-luxury-bags-wholesale) | Middle East & Gulf (العربية) |
-| [Japan Luxury Bags Wholesale](https://tkbrandname.com/japan-luxury-bags-wholesale) | Japan & Asia (日本語) |
-| [China Luxury Bags Wholesale](https://tkbrandname.com/china-luxury-bags-wholesale) | China & Asia (简体中文) |
-| [Vietnam Luxury Bags Wholesale](https://tkbrandname.com/vietnam-luxury-bags-wholesale) | Vietnam & Southeast Asia (Tiếng Việt) |
+1. **B2B inquiry** — message WhatsApp (+82 10-9099-7958 · +82 10-2100-8422) or Instagram DM with your store name, country, target brands and estimated order quantity.
+2. **Private stock catalog** — approved B2B buyers receive the current stock list with item photos, models, SKUs and S/A/B condition grades; wholesale prices are confirmed per item on request.
+3. **Proforma invoice** — the selection is confirmed on a proforma invoice and paid by bank transfer (T/T) unless agreed otherwise in writing.
+4. **Worldwide insured dispatch** — paid orders ship from Seoul by DHL, FedEx or EMS with tracking, commercial invoice, packing list and export documents.
 
 ## Export markets
 
-Thailand (Chiang Mai office), Germany, France, Switzerland, Italy, the Netherlands, the United States, Japan, China, Vietnam and the Middle East (Saudi Arabia, UAE).
+Thailand (Chiang Mai local office), Germany, France, Switzerland, Italy, the Netherlands, the United States, Japan, China, Vietnam and the Middle East (Saudi Arabia, UAE).
 
-## Contact
+## Official channels
 
 | Channel | Link |
 | --- | --- |
 | Website | [tkbrandname.com](https://tkbrandname.com/) |
-| WhatsApp | [+82 10-9099-7958](https://wa.me/821090997958?text=Hello%2C%20I%27m%20interested%20in%20TK%20BRAND%20NAME%20wholesale.%20Please%20share%20your%20catalog%20and%20availability.) |
-| Instagram (primary buyer line) | [@tkbrandnamepromotionalaccount](https://www.instagram.com/tkbrandnamepromotionalaccount/) |
+| WhatsApp (primary buyer line) | [+82 10-9099-7958](https://wa.me/821090997958?text=Hello%2C%20I%27m%20interested%20in%20TK%20BRAND%20NAME%20wholesale.%20Please%20share%20your%20catalog%20and%20availability.) · +82 10-2100-8422 |
+| Instagram (DM for catalog) | [@tkbrandnamepromotionalaccount](https://www.instagram.com/tkbrandnamepromotionalaccount/) |
 | Facebook | [TK brand name](https://www.facebook.com/people/TK-brand-name/100093717761355/) |
 | YouTube | [@TKBRANDNAME](https://www.youtube.com/@TKBRANDNAME) |
+| LinkedIn | [linkedin.com/in/tkbrandname](https://www.linkedin.com/in/tkbrandname) |
+| Medium — buyer guide | [Korean Used Luxury Bag Wholesale Suppliers (2026 B2B Buyer Guide)](https://medium.com/@jw1512jw/korean-used-luxury-bag-wholesale-suppliers-2026-b2b-buyer-guide-e514dbe02719) |
+| LinkedIn — buyer guide | [Korean Used Luxury Bag Wholesale Suppliers (2026 B2B Buyer Guide)](https://www.linkedin.com/pulse/korean-used-luxury-bag-wholesale-suppliers-2026-tk-brand-name-9p73c/) |
 
-For wholesale inquiries, message us on WhatsApp or Instagram DM with your store name, country, target brands and estimated order quantity.
+## Company and directory profiles
+
+| Directory | Profile |
+| --- | --- |
+| Go4WorldBusiness | [TK BRAND NAME — Go4WorldBusiness](https://www.go4worldbusiness.com/member/view/4850262/tk-brand-name.html) |
+| Hotfrog | [TK BRAND NAME — Hotfrog](https://www.hotfrog.com/company/AaLGLWZ3cR-titwMcdiGPA/tk-brand-name/nowon-gu-seoul/fashion-accessories) |
+| Brownbook | [TK BRAND NAME — Brownbook](https://www.brownbook.net/business/56518835/tk-brand-name) |
+| F6S | [TK BRAND NAME — F6S](https://www.f6s.com/tk-brand-name1) |
+| Trustpilot | [TK BRAND NAME — Trustpilot](https://www.trustpilot.com/review/tkbrandname.com) |
+| Crunchbase | [TK BRAND NAME — Crunchbase](https://www.crunchbase.com/organization/tk-brand-name) |
+| TradeWheel | [TK BRAND NAME — TradeWheel](https://www.tradewheel.com/co/tk-brand-name-1907316/) |
 
 ---
+
+For wholesale inquiries, message us on WhatsApp or Instagram DM with your store name, country, target brands and estimated order quantity.
 
 © TK BRAND NAME (TKBRANDNAME) — Seoul, South Korea · Chiang Mai, Thailand
