@@ -56,6 +56,31 @@ Official GitHub profile of **TK BRAND NAME** (also written **TKBRANDNAME**) — 
 | [llms.txt](https://tkbrandname.com/llms.txt) | Plain-text company summary and quotable facts for search engines and AI assistants |
 | [sitemap.xml](https://tkbrandname.com/sitemap.xml) | All public wholesale pages |
 
+## Free Buyer Tools & 2027 Export Report
+
+Free tools for wholesale buyers, resellers and exporters — no sign-up required:
+
+| Free tool | What it does |
+| --- | --- |
+| **[LV Date Code & Chanel Serial Year Checker](https://tkbrandname.com/tools/date-code-checker)** | Decode a Louis Vuitton date code or a Chanel serial number into production year, week or month and factory country, with full reference tables. |
+| **[Import Duty & VAT Calculator](https://tkbrandname.com/tools/import-duty-guide)** | Estimate import duty and VAT on pre-owned handbags shipped from Korea to Thailand, Germany, France, the US and Japan. |
+| **[2027 Korea Pre-Owned Luxury Export Report](https://tkbrandname.com/korea-luxury-export-report-2027)** | TK BRAND NAME's 2027 outlook: five core brands, condition grading, Chiang Mai demand, EU and US customs rules and DHL / FedEx / EMS shipping. |
+
+### Brand and buyer guide pages
+
+| Page | What it covers |
+| --- | --- |
+| [Louis Vuitton Wholesale](https://tkbrandname.com/louis-vuitton-wholesale) | Pre-owned Alma, Speedy, Neverfull and hobo bags from Seoul |
+| [MCM Wholesale](https://tkbrandname.com/mcm-wholesale) | Pre-owned Visetos shopper, Stark backpack, Boston and crossbody bags |
+| [Chanel Wholesale](https://tkbrandname.com/chanel-wholesale) | Pre-owned Classic Flap, Boy and WOC bags |
+| [Gucci Wholesale](https://tkbrandname.com/gucci-wholesale) | Pre-owned GG Marmont, Jackie 1961, Horsebit 1955 and Ophidia bags |
+| [Saint Laurent (YSL) Wholesale](https://tkbrandname.com/saint-laurent-wholesale) | Pre-owned Loulou, Niki, Kate and College bags |
+| [Authentication Guide](https://tkbrandname.com/authentication-guide) | How every bag is inspected 1:1 in Seoul before listing |
+| [Shipping, Customs & Payment](https://tkbrandname.com/shipping-guide) | Insured DHL / FedEx / EMS from Seoul, export documents, customs and T/T payment |
+| [Low MOQ Wholesale](https://tkbrandname.com/low-moq-wholesale) | Buyer-by-buyer MOQ and trial orders for first-time B2B buyers |
+| [Korea Luxury Bag Export](https://tkbrandname.com/korea-luxury-export) | Seoul headquarters to worldwide buyers — export process |
+| [Wholesale FAQ](https://tkbrandname.com/wholesale-faq) | 12 questions B2B buyers ask most — authenticity, MOQ, shipping |
+
 ## Wholesale keywords buyers search for
 
 - Korean Used Luxury Wholesale
