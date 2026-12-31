@@ -37,7 +37,7 @@ Official GitHub profile of **TK BRAND NAME** (also written **TKBRANDNAME**) — 
 
 | Market | Page | Local-language keywords |
 | --- | --- | --- |
-| **Korea** (English) | [Korea Luxury Bags Wholesale](https://tkbrandname.com/korea-luxury-bags-wholesale) | 한국 중고명품 도매 · 중고명품 가방 도매 · 명품가방 도매 공급처 · 중고명품 B2B 수출 |
+| **Korea** (English) | [Korea Luxury Bags Wholesale](https://tkbrandname.com/korea-luxury-bags-wholesale) | 한국 중고명품 가방 도매 · 명품가방 도매 공급처 · 중고명품 가방 B2B 수출 |
 | **Thailand** — Chiang Mai office | [Thailand Luxury Bags Wholesale](https://tkbrandname.com/thailand-luxury-bags-wholesale) | เกาหลี กระเป๋าแบรนด์เนมมือสอง ขายส่ง · กระเป๋าแบรนด์เนมมือสอง ขายส่ง เกาหลี |
 | **Germany & Europe** (Deutsch) | [Germany Luxury Bags Wholesale](https://tkbrandname.com/germany-luxury-bags-wholesale) | Gebrauchte Luxustaschen Großhandel Korea · Secondhand Luxustaschen Import Deutschland · Designer Handtaschen Großhandel Seoul |
 | **France & Europe** (Français) | [France Luxury Bags Wholesale](https://tkbrandname.com/france-luxury-bags-wholesale) | grossiste sacs de luxe occasion Corée · exportateur sacs de luxe seconde main Séoul · sacs de luxe d'occasion en gros Corée |
@@ -64,9 +64,9 @@ Free tools for wholesale buyers, resellers and exporters — no sign-up required
 | --- | --- |
 | **[LV Date Code & Chanel Serial Year Checker](https://tkbrandname.com/tools/date-code-checker)** | Decode a Louis Vuitton date code or a Chanel serial number into production year, week or month and factory country, with full reference tables. |
 | **[Import Duty & VAT Calculator](https://tkbrandname.com/tools/import-duty-guide)** | Estimate import duty and VAT on pre-owned handbags shipped from Korea to Thailand, Germany, France, the US and Japan. |
-| **[2027 Korea Pre-Owned Luxury Export Report](https://tkbrandname.com/korea-luxury-export-report-2027)** | TK BRAND NAME's 2027 outlook: five core brands, condition grading, Chiang Mai demand, EU and US customs rules and DHL / FedEx / EMS shipping. |
+| **[2027 Korea Pre-Owned Luxury Bag Export Report](https://tkbrandname.com/korea-luxury-export-report-2027)** | TK BRAND NAME's 2027 outlook: five core brands, condition grading, Chiang Mai demand, EU and US customs rules and DHL / FedEx / EMS shipping. |
 
-📄 **PDF editions (free download):** [2027 Korea Pre-Owned Luxury Export Report — PDF](https://github.com/tkbrandname/tkbrandname/releases/download/free-b2b-reference-2026-12-31/TK-BRAND-NAME_2027-Korea-Pre-Owned-Luxury-Export-Report.pdf) · [5-Brand Date Code & Serial Number Reference Guide — PDF](https://github.com/tkbrandname/tkbrandname/releases/download/free-b2b-reference-2026-12-31/TK-BRAND-NAME_5-Brand-Date-Code-Serial-Reference-Guide.pdf)
+📄 **PDF editions (free download):** [2027 Korea Pre-Owned Luxury Bag Export Report — PDF](https://github.com/tkbrandname/tkbrandname/releases/download/free-b2b-reference-2026-12-31/TK-BRAND-NAME_2027-Korea-Pre-Owned-Luxury-Export-Report.pdf) · [5-Brand Date Code & Serial Number Reference Guide — PDF](https://github.com/tkbrandname/tkbrandname/releases/download/free-b2b-reference-2026-12-31/TK-BRAND-NAME_5-Brand-Date-Code-Serial-Reference-Guide.pdf)
 
 ### Brand and buyer guide pages
 
@@ -85,17 +85,17 @@ Free tools for wholesale buyers, resellers and exporters — no sign-up required
 
 ## Wholesale keywords buyers search for
 
-- Korean Used Luxury Wholesale
+- Korean Used Luxury Bags Wholesale
 - Korean Pre-Owned Luxury Bags
 - Korean Used Luxury Bag Supplier
-- Luxury Wholesale Supplier Korea
+- Luxury Bags Wholesale Supplier Korea
 - Korean MCM Wholesale Supplier
 - Used Luxury Bags Wholesale Korea
 - Korea Secondhand Designer Bags
 - Korean Luxury Bag Supplier
 - Pre-Owned Designer Handbag Exporter Korea
 - Wholesale Vintage Luxury Bags Seoul
-- 한국 중고명품 도매 · 중고명품 B2B 수출
+- 한국 중고명품 가방 도매 · 중고명품 가방 B2B 수출
 
 ## How wholesale ordering works
 
@@ -128,7 +128,7 @@ Thailand (Chiang Mai local office), Germany, France, Switzerland, Italy, the Net
 | Go4WorldBusiness | [TK BRAND NAME — Go4WorldBusiness](https://www.go4worldbusiness.com/member/view/4850262/tk-brand-name.html) |
 | Hotfrog | [TK BRAND NAME — Hotfrog](https://www.hotfrog.com/company/AaLGLWZ3cR-titwMcdiGPA/tk-brand-name/nowon-gu-seoul/fashion-accessories) |
 | Brownbook | [TK BRAND NAME — Brownbook](https://www.brownbook.net/business/56518835/tk-brand-name) |
-| F6S | [TK BRAND NAME — F6S](https://www.f6s.com/tk-brand-name1) |
+| F6S | [TK BRAND NAME — F6S](https://www.f6s.com/company/tk-brand-name1) |
 | Trustpilot | [TK BRAND NAME — Trustpilot](https://www.trustpilot.com/review/tkbrandname.com) |
 | Crunchbase | [TK BRAND NAME — Crunchbase](https://www.crunchbase.com/organization/tk-brand-name) |
 | TradeWheel | [TK BRAND NAME — TradeWheel](https://www.tradewheel.com/co/tk-brand-name-1907316/) |
