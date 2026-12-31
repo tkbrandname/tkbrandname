@@ -66,6 +66,8 @@ Free tools for wholesale buyers, resellers and exporters — no sign-up required
 | **[Import Duty & VAT Calculator](https://tkbrandname.com/tools/import-duty-guide)** | Estimate import duty and VAT on pre-owned handbags shipped from Korea to Thailand, Germany, France, the US and Japan. |
 | **[2027 Korea Pre-Owned Luxury Export Report](https://tkbrandname.com/korea-luxury-export-report-2027)** | TK BRAND NAME's 2027 outlook: five core brands, condition grading, Chiang Mai demand, EU and US customs rules and DHL / FedEx / EMS shipping. |
 
+📄 **PDF editions (free download):** [2027 Korea Pre-Owned Luxury Export Report — PDF](https://github.com/tkbrandname/tkbrandname/releases/download/free-b2b-reference-2026-12-31/TK-BRAND-NAME_2027-Korea-Pre-Owned-Luxury-Export-Report.pdf) · [5-Brand Date Code & Serial Number Reference Guide — PDF](https://github.com/tkbrandname/tkbrandname/releases/download/free-b2b-reference-2026-12-31/TK-BRAND-NAME_5-Brand-Date-Code-Serial-Reference-Guide.pdf)
+
 ### Brand and buyer guide pages
 
 | Page | What it covers |
